@@ -12,13 +12,13 @@ Thank you for your interest in joining the team. I look forward to hearing from 
 **This applies to specific positions**
 
 **Level Designer**
-For this position I am looking for someone who has experience designing set pieces and creating living environments. 
+For this position I am looking for someone who has experience designing set pieces and creating living environments. Experience in Unity is a plus.
 
 **Artists**
-This position is designed to create all the 3D models that will be used in the game. 
+This position is designed to create all the 3D models that will be used in the game. Experience in Blender and Maya is a plus.
 
 **UI Designers**
-This position asks for the efficient use of screen space and creating a clean and intuitive menu system. 
+This position asks for the efficient use of screen space and creating a clean and intuitive menu system. Experience in Unity is a plus.
 
 **Web Developers**
 For this position I am looking for people who have experience creating websites and maintaining them. This will also be used as a way to promote the game and eventually get our name out into the world. 
